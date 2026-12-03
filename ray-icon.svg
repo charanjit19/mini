@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <defs>
+    <linearGradient id="rayGrad" x1="15%" y1="15%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#4285f4"/>
+      <stop offset="45%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="44" fill="#edf2fa"/>
+  <path d="M96 26C99.5 64 128 92.5 166 96C128 99.5 99.5 128 96 166C92.5 128 64 99.5 26 96C64 92.5 92.5 64 96 26Z" fill="url(#rayGrad)"/>
+</svg>

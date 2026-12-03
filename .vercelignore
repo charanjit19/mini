@@ -1,0 +1,8 @@
+app.py
+README.md
+rymec_report.md
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.local

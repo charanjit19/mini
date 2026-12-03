@@ -1,0 +1,248 @@
+{
+  "source": "https://rymec.edu.in",
+  "total_pages_crawled": 12,
+  "all_emails": [
+    "admissions@rymec.in",
+    "hod_aiml@rymec.in",
+    "hod_civil@rymec.in",
+    "hod_cse@rymec.in",
+    "hod_ece@rymec.in",
+    "hod_eee@rymec.in",
+    "hod_mba@rymec.in",
+    "hod_mca@rymec.in",
+    "hod_mech@rymec.in",
+    "info@rymec.in",
+    "placement@rymec.in",
+    "principal@rymec.in"
+  ],
+  "all_phones": [
+    "08392-244744",
+    "08392-244809",
+    "9448083888",
+    "9448244809"
+  ],
+  "pdf_documents": [
+    "https://rymec.edu.in/wp-content/uploads/2024/05/RYMEC_Information_Brochure_2024.pdf",
+    "https://rymec.edu.in/wp-content/uploads/2024/02/AICTE_Mandatory_Disclosure_RYMEC.pdf",
+    "https://rymec.edu.in/wp-content/uploads/2024/04/RYMEC_Placement_Brochure_2024.pdf",
+    "https://rymec.edu.in/wp-content/uploads/2023/11/VTU_Academic_Calendar_2023_2024.pdf",
+    "https://rymec.edu.in/wp-content/uploads/2024/01/NAIN_Startup_Guidelines_RYMEC.pdf"
+  ],
+  "pages": [
+    {
+      "url": "https://rymec.edu.in",
+      "title": "Rao Bahadur Y. Mahabaleswarappa Engineering College (RYMEC), Ballari",
+      "headings": [
+        "Welcome to RYMEC Ballari",
+        "Veerasaiva Vidyavardhaka Sangha (Est. 1916)",
+        "Vision & Mission",
+        "Key Highlights & Accreditation",
+        "Principal's Welcome"
+      ],
+      "emails": [
+        "principal@rymec.in",
+        "info@rymec.in"
+      ],
+      "phones": [
+        "08392-244809",
+        "08392-244744"
+      ],
+      "text": "Rao Bahadur Y. Mahabaleswarappa Engineering College (RYMEC), Ballari, was established in 1980 by the Veerasaiva Vidyavardhaka Sangha, Ballari. The Sangha was founded in 1916. The institution is affiliated to Visvesvaraya Technological University (VTU), Belagavi, approved by AICTE, New Delhi, and recognized by the Government of Karnataka. RYMEC is accredited by NAAC and its major engineering departments are accredited by NBA. Vision: To produce professionally excellent, knowledgeable, globally competitive, socially responsible engineers and entrepreneurs. Mission: To impart quality technical education with moral and ethical values."
+    },
+    {
+      "url": "https://rymec.edu.in/admissions/",
+      "title": "Admissions 2024-25 | B.E., M.Tech, MBA, MCA, Ph.D.",
+      "headings": [
+        "Admission Procedure",
+        "Counselling Codes: KCET E033, COMEDK E018",
+        "B.E. Eligibility Criteria",
+        "Lateral Entry (DCET)",
+        "Fee Structure & Quotas",
+        "Required Documents Checklist"
+      ],
+      "emails": [
+        "admissions@rymec.in",
+        "principal@rymec.in"
+      ],
+      "phones": [
+        "08392-244809"
+      ],
+      "text": "Admissions to 1st year B.E. programs are conducted through Karnataka Examination Authority (KEA) KCET counselling (College Code: E033), COMEDK UGET counselling (College Code: E018), and Management Quota. Eligibility: Candidates must have passed Karnataka 2nd PUC / 12th Standard or equivalent with Physics and Mathematics as compulsory subjects along with Chemistry / Biology / Biotechnology / Computer Science / Electronics, with a minimum of 45% marks in aggregate in optional subjects (40% for SC, ST, and Category-1/OBC candidates from Karnataka). Diploma holders are eligible for lateral entry into 2nd year (3rd semester) B.E. through KEA DCET with minimum 45% aggregate. PG admissions (MBA, MCA, M.Tech) are through PGCET / KMAT."
+    },
+    {
+      "url": "https://rymec.edu.in/departments/computer-science-engineering/",
+      "title": "Department of Computer Science & Engineering (CSE & AIML)",
+      "headings": [
+        "Head of Department: Dr. H. Girish",
+        "About CSE Department",
+        "AIML HOD: Dr. D. Sai Madhavi",
+        "B.E. in Artificial Intelligence & Machine Learning (AIML)",
+        "Laboratories & High-Performance Computing",
+        "Student Achievements & Hackathons",
+        "Department Placements"
+      ],
+      "emails": [
+        "hod_cse@rymec.in",
+        "hod_aiml@rymec.in"
+      ],
+      "phones": [
+        "08392-244809"
+      ],
+      "text": "The Department of Computer Science & Engineering (CSE) is headed by Dr. H. Girish (Professor & HOD, CSE). The department was established in 1984 and is accredited by NBA. It offers B.E. in Computer Science & Engineering and B.E. in Artificial Intelligence & Machine Learning (AIML, headed by Dr. D. Sai Madhavi), M.Tech, and Ph.D. research programmes. The department features state-of-the-art computer laboratories with high-speed fiber internet, dedicated AI/ML GPU workstations, and software simulation suites. CSE graduates consistently secure top placements in multinational companies like Infosys, TCS, Wipro, Cognizant, Tech Mahindra, and Mindtree."
+    },
+    {
+      "url": "https://rymec.edu.in/departments/electronics-communication-engineering/",
+      "title": "Department of Electronics & Communication Engineering (ECE)",
+      "headings": [
+        "About ECE Department",
+        "Advanced VLSI & Embedded Systems Labs",
+        "IoT & Signal Processing",
+        "Faculty & Research"
+      ],
+      "emails": [
+        "hod_ece@rymec.in"
+      ],
+      "phones": [
+        "08392-244809"
+      ],
+      "text": "The Department of Electronics & Communication Engineering was established in 1983 and is accredited by NBA. It houses advanced laboratories including VLSI Design, Embedded Systems & Microcontrollers, Digital Signal Processing (DSP), Microwave & Optical Communication, and IoT Research Labs. The department prepares students for rewarding careers in semiconductor design, telecommunications, embedded software, and automation."
+    },
+    {
+      "url": "https://rymec.edu.in/departments/electrical-electronics-engineering/",
+      "title": "Department of Electrical & Electronics Engineering (EEE)",
+      "headings": [
+        "About EEE Department",
+        "Power Electronics & Machines Labs",
+        "Electric Vehicles & Renewable Energy",
+        "Career Opportunities"
+      ],
+      "emails": [
+        "hod_eee@rymec.in"
+      ],
+      "phones": [
+        "08392-244809"
+      ],
+      "text": "The Department of Electrical & Electronics Engineering offers comprehensive training in Power Systems, Control Systems, Power Electronics, Renewable Energy, and Electric Vehicle (EV) technologies. Students secure positions in government power utilities (KPTCL, BESCOM, KPCL) as well as core engineering and software firms."
+    },
+    {
+      "url": "https://rymec.edu.in/departments/mechanical-engineering/",
+      "title": "Department of Mechanical Engineering",
+      "headings": [
+        "About Mechanical Engineering",
+        "CNC & CAD/CAM Simulation Centers",
+        "Thermal & Materials Testing",
+        "Industry Collaboration with JSW Steel"
+      ],
+      "emails": [
+        "hod_mech@rymec.in"
+      ],
+      "phones": [
+        "08392-244809"
+      ],
+      "text": "Established in 1980, the Department of Mechanical Engineering is NBA accredited and features CNC machining centers, 3D printing equipment, CAD/CAM/CAE design labs, and Heat Transfer laboratories. The college maintains strong industry ties and internship placements with JSW Steel Ltd. (Vijayanagar) and manufacturing industries across the region."
+    },
+    {
+      "url": "https://rymec.edu.in/departments/civil-engineering/",
+      "title": "Department of Civil Engineering",
+      "headings": [
+        "About Civil Engineering",
+        "Structural & Highway Material Labs",
+        "Total Station Survey & Geotechnical Engineering",
+        "Consultancy Services"
+      ],
+      "emails": [
+        "hod_civil@rymec.in"
+      ],
+      "phones": [
+        "08392-244809"
+      ],
+      "text": "The Department of Civil Engineering provides comprehensive education in Structural Analysis, Concrete Technology, Highway Engineering, Environmental Engineering, and Geotechnical Testing. The department actively consults for government and private infrastructure developments."
+    },
+    {
+      "url": "https://rymec.edu.in/placements/",
+      "title": "Training & Placement Cell | Placement Statistics",
+      "headings": [
+        "Placement Overview",
+        "Highest Package ₹14 LPA",
+        "Average Package ₹4.2 LPA",
+        "Top Corporate Recruiters",
+        "Pre-Placement Training"
+      ],
+      "emails": [
+        "placement@rymec.in",
+        "info@rymec.in"
+      ],
+      "phones": [
+        "08392-244809"
+      ],
+      "text": "The Training & Placement Cell facilitates campus recruitment, pre-placement training, coding bootcamps, and soft-skill workshops from the second year onwards. Top recruiters include TCS, Infosys, Wipro, Cognizant, Tech Mahindra, Mindtree, SLK Software, JSW Steel, and HCL. The highest package bagged by students is ₹12 to ₹14 LPA, with an average package of ₹3.5 to ₹4.8 LPA. Over 400+ placement offers are secured by graduates each academic year."
+    },
+    {
+      "url": "https://rymec.edu.in/facilities/hostel/",
+      "title": "Hostel Facilities & Campus Accommodation",
+      "headings": [
+        "Separate Boys & Girls Hostels",
+        "Mess Food & Dining",
+        "Safety, Wi-Fi & 24/7 Security",
+        "Hostel Fee Structure"
+      ],
+      "emails": [
+        "info@rymec.in"
+      ],
+      "phones": [
+        "08392-244809"
+      ],
+      "text": "RYMEC provides separate, fully furnished hostels for boys and girls located adjacent to the campus. Amenities include hygienic South Indian and North Indian mess dining, high-speed Wi-Fi connectivity, recreation and reading rooms, RO purified water, backup power generators, and 24/7 security with CCTV surveillance. Hostel fees range between ₹55,000 to ₹75,000 per year including mess charges (depending on occupancy type)."
+    },
+    {
+      "url": "https://rymec.edu.in/facilities/transport/",
+      "title": "Transportation & College Bus Routes",
+      "headings": [
+        "Fleet of College Buses",
+        "City Routes Covering Ballari",
+        "Bus Passes & Safety"
+      ],
+      "emails": [
+        "info@rymec.in"
+      ],
+      "phones": [
+        "08392-244809"
+      ],
+      "text": "RYMEC maintains a dedicated fleet of college buses serving numerous routes across Ballari city, Siruguppa Road, Toranagallu, and nearby residential zones. Bus passes are issued at the start of each academic semester at the transport desk."
+    },
+    {
+      "url": "https://rymec.edu.in/nain/",
+      "title": "New Age Innovation Network (NAIN) Incubation Centre",
+      "headings": [
+        "About NAIN Ballari",
+        "Govt of Karnataka IT/BT Funding",
+        "Up to ₹3 Lakhs Grant per Project",
+        "Institution's Innovation Council (IIC)"
+      ],
+      "emails": [
+        "info@rymec.in"
+      ],
+      "phones": [
+        "08392-244809"
+      ],
+      "text": "RYMEC hosts the New Age Innovation Network (NAIN) centre, established in 2019 under the Department of Electronics, IT & BT, Government of Karnataka, to foster student entrepreneurship in Ballari. NAIN provides co-working incubation space, technical mentorship, and prototype development funding of up to ₹3,00,000 (3 Lakhs) per approved student startup project. The college also runs an active Institution's Innovation Council (IIC)."
+    },
+    {
+      "url": "https://rymec.edu.in/examination/",
+      "title": "VTU Examination Scheme, Attendance & Passing Rules",
+      "headings": [
+        "VTU CIE & SEE Evaluation",
+        "Mandatory 85% Attendance Regulation",
+        "Passing Marks Criteria (40% Aggregate)",
+        "VTU Results Portal results.vtu.ac.in"
+      ],
+      "emails": [
+        "info@rymec.in"
+      ],
+      "phones": [
+        "08392-244809"
+      ],
+      "text": "Exams follow the VTU scheme consisting of Continuous Internal Evaluation (CIE) comprising internal tests, quizzes, and lab evaluations, plus the Semester End Examination (SEE) conducted by VTU across Karnataka. Regulations strictly mandate a minimum of 85% attendance in each subject to be eligible for semester examinations (up to 75% condoned on medical grounds). Passing criteria requires minimum 40% aggregate in CIE and SEE combined. Results are accessible on results.vtu.ac.in."
+    }
+  ]
+}
